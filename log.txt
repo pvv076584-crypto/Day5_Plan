@@ -1,0 +1,4 @@
+day 5:
+-learned Python functions
+-created multiple functions
+-built HTML page
